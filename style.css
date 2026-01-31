@@ -1,0 +1,104 @@
+.h1, .h2, .h3, .h4, .h5, .h6,
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif; /* Modern sans-serif stack */
+    font-weight: bold; /* Heavier weight for stronger emphasis */
+    line-height: 1.1;
+    color: #333; /* Dark gray for good contrast against white backgrounds */
+    letter-spacing: 0.5px; /* Slight letter-spacing for improved readability */
+    margin-bottom: 0.5em; /* Spacing to separate headings from following text */
+    text-transform: capitalize; /* Capitalize headings for consistency */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1); /* Subtle depth effect */
+}
+
+
+
+.page-content .figure {
+    display: flex; /* Use flexbox to control the layout */
+    justify-content: center; /* Center horizontally in the flex container */
+    align-items: center; /* Center vertically in the flex container */
+    text-align: center; /* Ensures inline or text content is centered as well */
+}
+
+.page-content .figure img {
+    margin: 0 auto; /* Horizontally centers the image */
+}
+
+
+.page-content p {
+    margin: 15px 0;
+    font-family: large-content-sans-serif-font, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;;
+    font-size: 16px;
+    
+}
+
+
+
+.page-content img.image-lb {
+    display: block;
+    margin: 0.5em auto 2em auto;
+    border: 0.5px solid black; /* Adjust thickness as desired */
+}
+
+
+
+.link-container {
+    font-family: 'Helvetica Neue', sans-serif; /* Updated font for a modern look */
+    padding: 10px; /* Increases padding for better spacing */
+    display: block; /* Changes display to block for better separation */
+    margin: 10px 0; /* Adds margin to separate from other content */
+    background-color: #f9f9f9; /* Adds a subtle background color */
+    border-left: 5px solid #2a9df4; /* Adds a left border for a modern accent */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Adds shadow for 3D effect */
+}
+
+.link-container span {
+    color: #555; /* Softens the label color for a modern look */
+    margin-right: 10px; /* Increases margin for better readability */
+    font-size: 14px; /* Reduces font size for a subtler appearance */
+    font-weight: normal; /* Changes weight to normal for a lighter feel */
+}
+
+#specialLink {
+    color: #ffffff; /* Bright white text for contrast */
+    text-decoration: none; /* Keeps text undecorated */
+    padding: 10px 20px; /* Increases padding for a more button-like appearance */
+    border-radius: 20px; /* Makes corners fully rounded */
+    border: none; /* Removes border for a cleaner look */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* Adds a stronger shadow for depth */
+    transition: all 0.2s ease-in-out; /* Speeds up the transition for a snappier effect */
+    text-transform: auto; /* Removes uppercase to soften the text */
+    font-size: 10px; /* Increases font size for readability */
+    font-weight: 500; /* Medium font weight for balance */
+}
+
+#specialLink:hover, #specialLink:focus {
+    background-color: #ffffff; /* Darkens the blue on hover/focus for depth */
+    color: #f0f0f0; /* Keeps text color consistent */
+    box-shadow: 0 5px 8px rgba(0,0,0,0.3); /* Intensifies shadow for a pop effect */
+    transform: scale(1.05); /* Scales up slightly on hover/focus for emphasis */
+}
+
+
+
+#specialLink2 {
+    color: #ffffff; /* Bright white text for contrast */
+    text-decoration: none; /* Keeps text undecorated */
+    padding: 10px 20px; /* Increases padding for a more button-like appearance */
+    border-radius: 20px; /* Makes corners fully rounded */
+    border: none; /* Removes border for a cleaner look */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* Adds a stronger shadow for depth */
+    transition: all 0.2s ease-in-out; /* Speeds up the transition for a snappier effect */
+    text-transform: auto; /* Removes uppercase to soften the text */
+    font-size: 10px; /* Increases font size for readability */
+    font-weight: 500; /* Medium font weight for balance */
+}
+
+#specialLink2:hover, #specialLink:focus {
+    background-color: #ffffff; /* Darkens the blue on hover/focus for depth */
+    color: #f0f0f0; /* Keeps text color consistent */
+    box-shadow: 0 5px 8px rgba(0,0,0,0.3); /* Intensifies shadow for a pop effect */
+    transform: scale(1.05); /* Scales up slightly on hover/focus for emphasis */
+}
+
+
+
