@@ -1,0 +1,93 @@
+---
+title: "TITLE"
+author: "<div style='display:flex; flex-direction:column; align-items:flex-start;'>
+  <strong>Sai Navaneet</strong>
+  <a href='https://sainavaneet.github.io/portfolio/' style='color:blue;text-decoration:underline; margin-top:4px;'>
+    <img src='https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/internetarchive.svg' alt='Portfolio' style='height:1em;vertical-align:middle;margin-right:4px;'/>Portfolio
+  </a>
+  <a href='mailto:sainavaneet76@gmail.com' style='color:blue;text-decoration:underline; margin-top:4px;'>
+    <img src='https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg' alt='Email' style='height:1em;vertical-align:middle;margin-right:4px;'/>sainavaneet76@gmail.com
+  </a>
+  <a href='https://github.com/sainavaneet' style='color:blue;text-decoration:underline; margin-top:4px;'>
+    <img src='https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg' alt='GitHub' style='height:1em;vertical-align:middle;margin-right:4px;'/>GitHub
+  </a>
+  <a href='https://www.linkedin.com/in/sainavaneet76/' style='color:blue;text-decoration:underline; margin-top:4px;'>
+    <img src='https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg' alt='LinkedIn' style='height:1em;vertical-align:middle;margin-right:4px;'/>LinkedIn
+  </a>
+</span>"
+output:
+  rmdformats::downcute:
+    toc_depth: 6
+    gallery: true
+    self_contained: true
+    thumbnails: false
+    lightbox: true
+    css: style.css
+pkgdown:
+  as_is: true
+---
+
+## Heading
+
+
+
+#### THis is for the videos 
+
+<style>
+  .demo-grid{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:14px;
+    max-width:900px;
+    margin:0 auto;
+  }
+  .demo-grid figure{ margin:0; }
+  .demo-grid figcaption{ font-size:0.95rem; margin:0 0 6px 2px; }
+  .demo-grid video{
+    width:100%;
+    max-width:420px;
+    border-radius:10px;
+    display:block;
+  }
+  @media (max-width: 900px){
+    .demo-grid video{ max-width:none; }
+  }
+  @media (max-width: 640px){
+    .demo-grid{ grid-template-columns:1fr; }
+  }
+</style>
+
+<div class="demo-grid">
+  <figure>
+    <figcaption><strong>Reaching task</strong></figcaption>
+    <video controls playsinline preload="metadata">
+      <source src="reaching-task-ba9df8ba6b161cd566630b53bb7986cc.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </figure>
+
+  <figure>
+    <figcaption><strong>Lifting cube</strong></figcaption>
+    <video controls playsinline preload="metadata">
+      <source src="lifting-cube-412a661d29f87b34d3131193f9fc8642.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </figure>
+
+  <figure>
+    <figcaption><strong>Opening drawer</strong></figcaption>
+    <video controls playsinline preload="metadata">
+      <source src="opening-drawer-31cfa5da358e6348af85c000445a1490.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </figure>
+
+  <figure>
+    <figcaption><strong>OpenArm bi reach demo</strong></figcaption>
+    <video controls playsinline preload="metadata">
+      <source src="openarm-bi-reach-demo-6e4dbf692ff841ba2292286c94e1e755.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </figure>
+</div>
+
